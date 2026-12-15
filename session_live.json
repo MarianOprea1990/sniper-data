@@ -92,7 +92,8 @@
       "away_position": 9,
       "position_info": "\n📊 POZIȚII: Dortmund (#2) vs Augsburg (#9) - Dortmund avantaj (+7 poziții)",
       "calculation_method": "orchestrator",
-      "overconfidence_capped": true
+      "overconfidence_capped": true,
+      "_quality_score": 60
     },
     {
       "team1": "Hoffenheim",
@@ -186,7 +187,8 @@
       "away_position": 14,
       "position_info": "\n📊 POZIȚII: Hamburger SV (#10) vs FC Koln (#14) - Hamburger SV avantaj (+4 poziții)",
       "calculation_method": "orchestrator",
-      "overconfidence_capped": false
+      "overconfidence_capped": false,
+      "_quality_score": 85
     },
     {
       "team1": "Arminia Bielefeld",
@@ -233,7 +235,8 @@
       "away_position": 4,
       "position_info": "\n📊 POZIȚII: Preussen Munster (#13) vs Paderborn (#4) - Paderborn avantaj (+9 poziții)",
       "calculation_method": "orchestrator",
-      "overconfidence_capped": false
+      "overconfidence_capped": false,
+      "_quality_score": 60
     },
     {
       "team1": "Braunschweig",
@@ -374,7 +377,8 @@
       "away_position": 11,
       "position_info": "\n📊 POZIȚII: Holstein Kiel (#17) vs Nurnberg (#11) - Nurnberg avantaj (+6 poziții)",
       "calculation_method": "orchestrator",
-      "overconfidence_capped": false
+      "overconfidence_capped": false,
+      "_quality_score": 70
     },
     {
       "team1": "Saarbrucken",
@@ -421,7 +425,8 @@
       "away_position": 14,
       "position_info": "\n📊 POZIȚII: Saarbrucken (#16) vs Regensburg (#14) - Regensburg avantaj (+2 poziții)",
       "calculation_method": "orchestrator",
-      "overconfidence_capped": false
+      "overconfidence_capped": false,
+      "_quality_score": 70
     },
     {
       "team1": "TSV Havelse",
@@ -609,7 +614,8 @@
       "away_position": 3,
       "position_info": "\n📊 POZIȚII: Hansa Rostock (#7) vs Duisburg (#3) - Duisburg avantaj (+4 poziții)",
       "calculation_method": "orchestrator",
-      "overconfidence_capped": false
+      "overconfidence_capped": false,
+      "_quality_score": 40
     },
     {
       "team1": "Munich 1860",
@@ -797,7 +803,8 @@
       "away_position": 12,
       "position_info": "\n📊 POZIȚII: Chelsea (#5) vs Newcastle (#12) - Chelsea avantaj (+7 poziții)",
       "calculation_method": "orchestrator",
-      "overconfidence_capped": true
+      "overconfidence_capped": true,
+      "_quality_score": 50
     },
     {
       "team1": "Arsenal",
@@ -844,7 +851,8 @@
       "away_position": 8,
       "position_info": "\n📊 POZIȚII: Arsenal (#1) vs Everton (#8) - Arsenal avantaj (+7 poziții)",
       "calculation_method": "orchestrator",
-      "overconfidence_capped": false
+      "overconfidence_capped": false,
+      "_quality_score": 65
     },
     {
       "team1": "West Ham",
@@ -891,7 +899,8 @@
       "away_position": 2,
       "position_info": "\n📊 POZIȚII: West Ham (#18) vs Manchester City (#2) - Manchester City avantaj (+16 poziții)",
       "calculation_method": "orchestrator",
-      "overconfidence_capped": true
+      "overconfidence_capped": true,
+      "_quality_score": 60
     },
     {
       "team1": "Coventry",
@@ -1314,7 +1323,8 @@
       "away_position": 18,
       "position_info": "\n📊 POZIȚII: Leicester (#21) vs QPR (#18) - QPR avantaj (+3 poziții)",
       "calculation_method": "orchestrator",
-      "overconfidence_capped": false
+      "overconfidence_capped": false,
+      "_quality_score": 70
     },
     {
       "team1": "West Brom",
@@ -1972,7 +1982,8 @@
       "away_position": 6,
       "position_info": "\n📊 POZIȚII: Udinese (#11) vs Juventus (#6) - Juventus avantaj (+5 poziții)",
       "calculation_method": "orchestrator",
-      "overconfidence_capped": true
+      "overconfidence_capped": true,
+      "_quality_score": 65
     },
     {
       "team1": "Lorient",
@@ -2019,7 +2030,8 @@
       "away_position": 2,
       "position_info": "\n📊 POZIȚII: Lorient (#10) vs Lens (#2) - Lens avantaj (+8 poziții)",
       "calculation_method": "orchestrator",
-      "overconfidence_capped": true
+      "overconfidence_capped": true,
+      "_quality_score": 50
     },
     {
       "team1": "Angers",
@@ -2113,7 +2125,8 @@
       "away_position": 9,
       "position_info": "\n📊 POZIȚII: Monaco (#7) vs Brest (#9) - Monaco avantaj (+2 poziții)",
       "calculation_method": "orchestrator",
-      "overconfidence_capped": false
+      "overconfidence_capped": false,
+      "_quality_score": 80
     },
     {
       "team1": "Vitoria Guimaraes",
@@ -2254,7 +2267,8 @@
       "away_position": 3,
       "position_info": "\n📊 POZIȚII: Arouca (#11) vs Benfica (#3) - Benfica avantaj (+8 poziții)",
       "calculation_method": "orchestrator",
-      "overconfidence_capped": true
+      "overconfidence_capped": true,
+      "_quality_score": 60
     },
     {
       "team1": "FC Volendam",
@@ -2583,7 +2597,8 @@
       "away_position": 5,
       "position_info": "\n📊 POZIȚII: Zurich (#10) vs Sion (#5) - Sion avantaj (+5 poziții)",
       "calculation_method": "orchestrator",
-      "overconfidence_capped": false
+      "overconfidence_capped": false,
+      "_quality_score": 60
     },
     {
       "team1": "Thun",
@@ -2727,9 +2742,9 @@
       "overconfidence_capped": false
     }
   ],
-  "timestamp": "2026-08-01T02:34:31.140933",
-  "session_start": "2026-08-01T02:34:31.140933",
+  "timestamp": "2026-12-15T01:44:19.485766",
+  "session_start": "2026-12-15T01:44:19.485766",
   "total_matches": 58,
-  "_synced_at": "2026-08-01T00:34:31Z",
+  "_synced_at": "2026-12-15T00:44:19Z",
   "_sync_source": "SniperShootElite GUI"
 }
